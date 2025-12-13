@@ -12,7 +12,7 @@
 
 <br clear="both">
 
-<h2 align="center">Karoline Rossetto</h2>
+<h3 align="center">Karoline Rossetto</h3>
 
 ###
 
