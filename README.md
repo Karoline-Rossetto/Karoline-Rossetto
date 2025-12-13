@@ -12,9 +12,9 @@
 
 <br clear="both">
 
-<h3 align="center">Karoline Rossetto</h3>
-
-###
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=440&size=22&pause=1000&color=ac5be8&center=true&vCenter=true&repeat=true&width=435&lines=Karoline-Rossetto" alt="Typing SVG" /></a>
+</p> <br>
 
 <br clear="both">
 
