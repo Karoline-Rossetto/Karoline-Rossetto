@@ -1,4 +1,4 @@
-<h2 align="left">✨Bem-vindo(a) ao meu universo no GitHub 💻🌌</h2>
+<h2 align="left">🌌💻Bem-vindo(a) ao meu universo no GitHub 💻🌌</h2>
 
 ###
 
