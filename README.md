@@ -5,7 +5,7 @@
 <br clear="both">
 
 <div align="center">
-  <img height="350" src="https://user-images.githubusercontent.com/97012708/233769558-710dd1c2-75c1-4e35-bf96-7d125a4c25b2.gif"  />
+  <img height="350" weight="350" src="https://user-images.githubusercontent.com/97012708/233769558-710dd1c2-75c1-4e35-bf96-7d125a4c25b2.gif"  />
 </div>
 
 ###
